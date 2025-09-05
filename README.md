@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://twitter.com/shadow25415907" target="blank"><img src="https://img.shields.io/twitter/follow/shadow25415907?logo=twitter&style=for-the-badge" alt="shadow25415907" /></a> </p>
 
-- 🔭 I’m currently working on **RCP**
+- 🔭 I’m currently working on **RCP** and **Management System**
 
 - 🌱 I’m currently learning **PHP, JavaScript, Data Science**
 
