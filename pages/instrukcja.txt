@@ -1,0 +1,88 @@
+Instrukcja obsługi systemu ETA Dashboard
+
+1. Logowanie
+- Wejdź na stronę logowania (login.php).
+- Podaj nazwę użytkownika i hasło, kliknij "Zaloguj".
+- Po poprawnym logowaniu zostaniesz przekierowany do panelu.
+
+2. Dashboard (dashboard.php)
+- Panel główny z podsumowaniem statystyk: liczba zamówień, produktów, wykresy.
+- Można przeglądać wykresy zamówień wg miesięcy i lat oraz produkty wg kategorii.
+- Kafelek "Ostatnie zamówienia" pokazuje 5 najnowszych zamówień.
+- Powiadomienia wyświetlają się w prawym górnym rogu – kliknij ikonę dzwonka, by zobaczyć szczegóły.
+
+3. Mapa (map.php)
+- Przeglądaj rozmieszczenie markerów na mapie.
+- Markery mogą przedstawiać produkty lub inne obiekty.
+- Kliknij marker, aby zobaczyć szczegóły.
+
+4. Produkty (products.php)
+- Lista wszystkich produktów w systemie.
+- Możesz przeglądać szczegóły produktu, takie jak kategoria, numer seryjny, ilość na stanie.
+- Wyszukiwarka pozwala filtrować produkty po nazwie lub kategorii.
+
+5. Komponenty (components.php)
+- Lista komponentów oraz struktura BOM (powiązania produkt-komponent).
+- Możesz przeglądać, dodawać, edytować i usuwać komponenty (jeśli masz odpowiednie uprawnienia).
+- Dodawanie komponentu: kliknij "Dodaj komponent", wypełnij formularz i zatwierdź.
+- Dodawanie powiązania BOM: kliknij "Dodaj produkt" lub użyj menu kontekstowego w drzewie BOM.
+- Edycja ilości magazynowej i sugerowanego stanu dostępna dla admina.
+- Eksportuj listę komponentów do pliku CSV.
+
+6. Magazyn (storage.php)
+- Przeglądaj stan magazynowy produktów i komponentów.
+- Możesz edytować ilość na stanie (dla admina).
+- Komponenty z niskim stanem są oznaczone – sprawdź kolumnę "Status".
+- Sekcja "Co trzeba zamówić" pokazuje listę brakujących produktów i komponentów.
+- Możesz eksportować listę magazynową oraz brakujące komponenty wg BOM do pliku CSV.
+- Filtry pozwalają przeszukiwać i sortować listę według typu, statusu i nazwy.
+
+7. Zamówienia (orders.php)
+- Lista zamówień klientów.
+- Przeglądaj szczegóły zamówienia: klient, produkt, ilość, status, notatki.
+- Powiadomienia o nowych zamówieniach pojawiają się w panelu.
+- Edycja i usuwanie zamówień dostępne dla admina.
+
+8. Panel administracyjny (admin.php) – tylko dla administratora (rola 1)
+- Zarządzaj użytkownikami: dodawaj, edytuj, usuwaj, przypisuj role.
+- Zarządzaj rolami: dodawaj, edytuj, usuwaj role systemowe.
+- Zarządzaj markerami na mapie: dodawaj, edytuj, usuwaj markery.
+- Zarządzaj produktami: dodawaj, edytuj, usuwaj produkty.
+- Zarządzaj komponentami: dodawaj, edytuj, usuwaj komponenty.
+- Zarządzaj strukturą BOM: dodawaj, edytuj, usuwaj powiązania produkt-komponent.
+- Zarządzaj zamówieniami: edytuj, usuwaj zamówienia.
+- Eksportuj zamówienia do CSV, Excel lub PDF.
+- Paginacja pozwala przeglądać duże listy w częściach.
+- Wszystkie operacje wymagają potwierdzenia – system pyta o zgodę przed usunięciem.
+
+9. Panel CEO (ceo.php) – tylko dla CEO (rola 8) i admina (rola 1)
+- Dodawaj ogłoszenia widoczne dla wszystkich użytkowników.
+- Ustal priorytet ogłoszenia (informacja, ostrzeżenie, krytyczne) oraz datę widoczności.
+- Ogłoszenia pojawiają się w powiadomieniach.
+- Panel CEO nie służy do zarządzania danymi – tylko do komunikacji.
+
+10. Powiadomienia
+- Ikona dzwonka w prawym górnym rogu pokazuje nowe powiadomienia (np. krytyczny stan magazynowy, nowe zamówienia, ogłoszenia).
+- Kliknij powiadomienie, aby je oznaczyć jako przeczytane lub ukryć.
+- Powiadomienia są sortowane od najnowszych.
+
+11. Wylogowanie
+- Kliknij "Wyloguj" w menu bocznym, aby zakończyć sesję.
+
+Wskazówki ogólne:
+- Używaj wyszukiwarki i filtrów, aby szybko znaleźć potrzebne dane.
+- Eksportuj dane do plików, jeśli potrzebujesz raportów lub zestawień.
+- Jeśli nie widzisz opcji edycji lub dodawania, prawdopodobnie nie masz odpowiednich uprawnień – skontaktuj się z administratorem.
+- W przypadku problemów technicznych lub pytań, zgłoś się do administratora systemu.
+
+
+
+Instalacja:
+- Na serwerze pobrać program XAMPP
+- do folderu \xampp\htdocs wrzucić folder dashboardeta
+- Otworzyć program XAMPP i włączyć Apache i mysql
+- Otworzyć przeglądarkę pod adresem localhost/phpmyadmin
+- utworzyć nową bazę danych pod przyciskiem New w sidebarze
+- Nową bazę danych nazwać eta_dashboard i wybrać język utf8_polish_ci
+- Po utworzeniu bazy danych Wybrać import i wrzucić plik eta_dashboard.sql
+- Następnie można korzystać z lokalnej strony pod adresem localhost/dashboardeta/pages/login.php
