@@ -1,16 +1,10 @@
-<!-- Animowany baner górny -->
+<h1 align="center">Hi, I'm Jacob (ShadOw) 👋</h1>
+<h3 align="center">Data Analyst & Architect • Full-Stack Developer</h3>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:0e75b6&height=200&section=header&text=Jacob%20(IShadOwc)&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20%26%20Architect%20%7C%20Full-Stack%20Developer&descAlignY=62&descSize=18&animation=fadeIn" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+ETA+Dashboard+System;Designing+Databases+%26+Data+Architectures;React+%7C+JavaScript+%7C+PHP+%7C+SQL;Owner+%40+HighReadinessUnit+%26+North-Sector-Studios" alt="Typing SVG" />
 </p>
 
-<!-- Animowany tekst (Typing SVG) -->
-<p align="center">
-  <a href="https://github.com/IShadOwc">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Data+Analyst+%26+Data+Architect;Full-Stack+Dev+(React+%7C+JS+%7C+PHP+%7C+SQL);Building+ETA+Dashboard+System;Owner+%40+HighReadinessUnit+%26+North-Sector-Studios" alt="Typing SVG" />
-  </a>
-</p>
-
-<!-- Sociale i licznik -->
 <p align="center">
   <a href="mailto:kjakub136@gmail.com">
     <img src="https://img.shields.io/badge/Email-kjakub136%40gmail.com-0e75b6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -24,11 +18,55 @@
 
 ---
 
-### `>_` About & Current Focus
+### `>_` About Me
 
-```yaml
-role: Data Analyst / Data Architect & Full-Stack Developer
-focus:
-  - Building & scaling internal enterprise systems (ETA Dashboard System)
-  - Designing relational databases, data flows & analytical dashboards
-  - Developing modern web applications & custom automation tools
+- 💼 **Day-to-day:** Working as a **Data Analyst / Data Architect** and **Full-Stack Developer**, turning business requirements into scalable web apps and structured databases.
+- 🔭 **Currently building:** **ETA Dashboard System** — an internal enterprise platform covering dashboards, RCP, and management workflows.
+- 🏛️ **Organizations:** Founder & Owner of [**HighReadinessUnit**](https://github.com/HighReadinessUnit) and [**North-Sector-Studios**](https://github.com/North-Sector-Studios).
+- ⚙️ **Core focus:** Relational database design (SQL/MariaDB/MySQL), backend APIs, modern React frontends, and custom automation/server tooling.
+
+---
+
+### 🚀 Active Projects & Organizations
+
+| Project / Organization | Role | Description |
+| :--- | :--- | :--- |
+| **ETA Dashboard System** | Lead Developer | Enterprise internal system for dashboards, RCP tracking, and operational workflows. |
+| [**HighReadinessUnit**](https://github.com/HighReadinessUnit) | Owner | Organization developing custom infrastructure, web portals, and dedicated server tools. |
+| [**North-Sector-Studios**](https://github.com/North-Sector-Studios) | Owner | Independent studio focused on software engineering, tooling, and interactive projects. |
+
+---
+
+### 🛠️ Tech Stack
+
+<p align="center">
+  <b>Frontend & Web</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,js,html,css,tailwind&theme=dark" alt="Frontend Stack" />
+</p>
+
+<p align="center">
+  <b>Backend, Data & Databases</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=php,nodejs,py,mysql,postgres&theme=dark" alt="Backend and Data Stack" />
+</p>
+
+<p align="center">
+  <b>Infrastructure & Tools</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=linux,git,github,vscode,figma&theme=dark" alt="Tools Stack" />
+</p>
+
+---
+
+### 📊 GitHub Analytics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ishadowc&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishadowc&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ishadowc&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ishadowc&bg_color=0d1117&color=38bdf8&line=0e75b6&point=ffffff&area=true&hide_border=true" alt="Activity Graph" width="95%" />
+</p>
