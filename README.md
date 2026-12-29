@@ -54,7 +54,7 @@
 
 <p align="center">
   <a href="https://github.com/North-Sector-Studios">
-    <img src="./banner.svg" alt="North Sector Studios Banner" width="100%" />
+    <img src="https://raw.githubusercontent.com/North-Sector-Studios/.github/main/profile/banner.svg" alt="North Sector Studios Banner" width="100%" />
   </a>
 </p>
 
