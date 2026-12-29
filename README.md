@@ -93,9 +93,9 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=IShadOwc&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=IShadOwc&theme=dark&hide_border=true&background=0d1117&stroke=30363d&ring=ef4444&fire=ef4444&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=e6edf3&sideLabels=8b949e&dates=6e7681" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ishadowc&bg_color=0d1117&color=38bdf8&line=0e75b6&point=ffffff&area=true&hide_border=true" alt="Activity Graph" width="95%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=IShadOwc&bg_color=0d1117&color=8b949e&line=ef4444&point=ffffff&area=true&area_color=ef4444&hide_border=true" alt="Activity Graph" width="100%" />
 </p>
