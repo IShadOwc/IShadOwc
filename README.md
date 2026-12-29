@@ -84,12 +84,9 @@
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=IShadOwc&theme=github_dark" alt="Profile Details" />
-</p>
-
-<p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=IShadOwc&theme=github_dark" alt="GitHub Stats" />
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=IShadOwc&theme=github_dark" alt="Top Languages" />
+  <img src="https://img.shields.io/github/followers/IShadOwc?label=FOLLOWERS&style=for-the-badge&color=1f2937&labelColor=0d1117" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/IShadOwc?affiliations=OWNER%2CCOLLABORATOR&label=STARS&style=for-the-badge&color=ef4444&labelColor=0d1117" alt="Stars" />
+  <img src="https://img.shields.io/badge/REPOS-PUBLIC%20%26%20PRIVATE-1f2937?style=for-the-badge&labelColor=0d1117" alt="Repos" />
 </p>
 
 <p align="center">
