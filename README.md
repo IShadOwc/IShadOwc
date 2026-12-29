@@ -84,12 +84,12 @@
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=IShadOwc&theme=tokyonight" alt="Profile Details" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=IShadOwc&theme=github_dark" alt="Profile Details" />
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=IShadOwc&theme=tokyonight" alt="GitHub Stats" />
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=IShadOwc&theme=tokyonight" alt="Top Languages" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=IShadOwc&theme=github_dark" alt="GitHub Stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=IShadOwc&theme=github_dark" alt="Top Languages" />
 </p>
 
 <p align="center">
