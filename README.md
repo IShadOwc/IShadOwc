@@ -29,12 +29,31 @@
 
 ### 🚀 Active Projects & Organizations
 
-| Project / Organization | Role | Description |
-| :--- | :--- | :--- |
-| **ETA Dashboard System** | Lead Developer | Enterprise internal system for dashboards, RCP tracking, and operational workflows. |
-| [**HighReadinessUnit**](https://github.com/HighReadinessUnit) | Owner | Organization developing custom infrastructure, web portals, and dedicated server tools. |
-| [**North-Sector-Studios**](https://github.com/North-Sector-Studios) | Owner | Independent studio focused on software engineering, tooling, and interactive projects. |
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/North-Sector-Studios">
+        <img src="./assets/nss-banner.svg" alt="North Sector Studios" width="100%" />
+      </a>
+      <br />
+      <b>North Sector Studios</b> • <i>Owner</i>
+      <br />
+      <sub>Independent studio developing advanced software, modding frameworks, server management solutions, and custom game assets for the Arma ecosystem.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/HighReadinessUnit">
+        <!-- Gdy wrzucisz baner HRU, podmień poniższy link -->
+        <img src="https://github.com/HighReadinessUnit.png?size=200" alt="HighReadinessUnit" height="100" />
+      </a>
+      <br /><br />
+      <b>HighReadinessUnit</b> • <i>Owner</i>
+      <br />
+      <sub>Organization managing custom infrastructure, web portals, and dedicated server tooling.</sub>
+    </td>
+  </tr>
+</table>
 
+> 💼 **Day-job flagship project:** **ETA Dashboard System** (`Lead Developer`) — internal enterprise platform covering dashboards, RCP tracking, and operational workflows.
 ---
 
 ### 🛠️ Tech Stack
