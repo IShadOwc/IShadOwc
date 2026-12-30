@@ -36,7 +36,7 @@
         <img src="https://github.com/North-Sector-Studios.png?size=200" alt="North Sector Studios" height="100" />
       </a>
       <br /><br />
-      <b>North Sector Studios</b> • <i>Owner</i>
+      <b>North Sector Studios</b> • <i>Founder</i>
       <br />
       <sub>Independent studio developing advanced software, modding frameworks, server management solutions, and custom game assets for the Arma ecosystem.</sub>
     </td>
